@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Erdem İsmail Öztürk | Academic Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f6f9;
+            color: #333;
+        }
+        header {
+            background: #1e3a8a;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        section {
+            padding: 40px;
+            max-width: 900px;
+            margin: auto;
+        }
+        h2 {
+            border-bottom: 2px solid #1e3a8a;
+            padding-bottom: 5px;
+        }
+        footer {
+            background: #111827;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            margin-top: 15px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Erdem İsmail Öztürk</h1>
+    <p>Researcher | Computer Engineering | FPGA & HLS</p>
+</header>
+
+<section>
+    <h2>About Me</h2>
+    <div class="card">
+        <p>I am a researcher focused on High-Level Synthesis (HLS), FPGA acceleration, and high-performance computing systems.</p>
+    </div>
+
+    <h2>Research Interests</h2>
+    <div class="card">
+        <ul>
+            <li>FPGA-based Accelerators</li>
+            <li>OpenCL Kernel Optimization</li>
+            <li>High-Level Synthesis</li>
+            <li>Parallel Computing</li>
+        </ul>
+    </div>
+
+    <h2>Publications</h2>
+    <div class="card">
+        <p><strong>2025:</strong> Optimized OpenCL Kernel Design for Xeon+FPGA Platforms</p>
+    </div>
+
+    <h2>Contact</h2>
+    <div class="card">
+        <p>Email: erdem@example.com</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 Erdem İsmail Öztürk | Academic Website
+</footer>
+
+</body>
+</html>
